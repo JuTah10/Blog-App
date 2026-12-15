@@ -16,8 +16,8 @@ export default function Experience() {
     const experience = [
         {
             company: "RBC",
-            title: "Network Security Automation Analyst Co-op @ Royal Bank of Canada",
-            duration: "INCOMING · JAN 2027 - AUG 2027",
+            title: "Incoming Co-op @ Royal Bank of Canada",
+            duration: "JAN 2027 - AUG 2027",
             description: [
                 {
                     order: "rbc-first",
